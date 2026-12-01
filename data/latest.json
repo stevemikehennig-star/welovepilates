@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T16:44:06.607355+00:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T23:38:37.932416+00:00",
   "site": "https://www.welovepilates.de",
   "overall_status": "error",
   "sections": [
     {
       "key": "uptime",
       "title": "Website & Fehler",
-      "status": "warning",
-      "summary": "Alle Seiten erreichbar, aber 1 langsam / 0 tote Links.",
+      "status": "ok",
+      "summary": "Alle 4 Seiten erreichbar und schnell.",
       "metrics": {
         "geprüfte_seiten": 4,
         "tote_links": 0,
@@ -19,7 +19,7 @@
           "page": "Startseite",
           "url": "https://www.welovepilates.de/",
           "http": 200,
-          "load_seconds": 0.91,
+          "load_seconds": 1.86,
           "status": "ok",
           "seo_issues": [
             "Title zu lang (78 Zeichen) — wird abgeschnitten."
@@ -36,7 +36,7 @@
           "page": "Kurse",
           "url": "https://www.welovepilates.de/kurse",
           "http": 200,
-          "load_seconds": 1.91,
+          "load_seconds": 1.22,
           "status": "ok",
           "seo_issues": [],
           "seo_metrics": {
@@ -51,7 +51,7 @@
           "page": "Preise",
           "url": "https://www.welovepilates.de/preise",
           "http": 200,
-          "load_seconds": 1.65,
+          "load_seconds": 0.94,
           "status": "ok",
           "seo_issues": [
             "Title zu lang (70 Zeichen) — wird abgeschnitten.",
@@ -69,9 +69,8 @@
           "page": "Kontakt",
           "url": "https://www.welovepilates.de/kontakt",
           "http": 200,
-          "load_seconds": 4.54,
-          "status": "warning",
-          "detail": "Langsam: 4.5s (Schwelle 4.0s)"
+          "load_seconds": 0.96,
+          "status": "ok"
         }
       ],
       "suggestions": [
@@ -95,7 +94,7 @@
         "js_errors_list": [
           "Failed to load resource: the server responded with a status of 404 (Not Found)"
         ],
-        "screenshot": "docs/assets/booking/failure-2026-11-30.png"
+        "screenshot": "docs/assets/booking/failure-2026-12-02.png"
       },
       "items": [
         {
@@ -120,7 +119,7 @@
       ],
       "suggestions": [
         "Buchungswidget dringend manuell prüfen — Kunden können evtl. nicht buchen!",
-        "Screenshot des Fehlers: docs/assets/booking/failure-2026-11-30.png",
+        "Screenshot des Fehlers: docs/assets/booking/failure-2026-12-02.png",
         "1 JavaScript-Fehler im Buchungs-Widget prüfen (siehe Details)."
       ],
       "setup_hint": "",
@@ -179,7 +178,7 @@
     },
     {
       "bereich": "Buchungsprozess",
-      "vorschlag": "Screenshot des Fehlers: docs/assets/booking/failure-2026-11-30.png"
+      "vorschlag": "Screenshot des Fehlers: docs/assets/booking/failure-2026-12-02.png"
     },
     {
       "bereich": "Buchungsprozess",
