@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:59:39.876687+00:00",
+  "generated_at": "2026-12-16T15:54:29.597096+00:00",
   "site": "https://www.welovepilates.de",
   "overall_status": "error",
   "sections": [
@@ -19,7 +19,7 @@
           "page": "Startseite",
           "url": "https://www.welovepilates.de/",
           "http": 200,
-          "load_seconds": 1.21,
+          "load_seconds": 1.06,
           "status": "ok",
           "seo_issues": [
             "Title zu lang (78 Zeichen) — wird abgeschnitten."
@@ -36,7 +36,7 @@
           "page": "Kurse",
           "url": "https://www.welovepilates.de/kurse",
           "http": 200,
-          "load_seconds": 1.13,
+          "load_seconds": 3.8,
           "status": "ok",
           "seo_issues": [],
           "seo_metrics": {
@@ -51,7 +51,7 @@
           "page": "Preise",
           "url": "https://www.welovepilates.de/preise",
           "http": 200,
-          "load_seconds": 0.91,
+          "load_seconds": 1.18,
           "status": "ok",
           "seo_issues": [
             "Title zu lang (70 Zeichen) — wird abgeschnitten.",
@@ -69,7 +69,7 @@
           "page": "Kontakt",
           "url": "https://www.welovepilates.de/kontakt",
           "http": 200,
-          "load_seconds": 1.02,
+          "load_seconds": 1.0,
           "status": "ok"
         }
       ],
